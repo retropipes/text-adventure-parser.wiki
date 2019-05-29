@@ -116,18 +116,12 @@
 
 \#j = Jump to subroutine with name once
 
-\#Y = Start of subroutine with name
+\#M = Start of subroutine with name
 
-\#y = End of subroutine with name
+\#m = End of subroutine with name
 
-\#Z = Name of global hint or help command
+\#T = Return from subroutine with success
 
-\#z = Name of room-specific hint or help command
+\#t = Return from subroutine with failure
 
-\#X = Return from subroutine with success
-
-\#x = Return from subroutine with failure
-
-\#M = Constant for success (used as argument value and with tests)
-
-\#m = Constant for failure (used as argument value and with tests)
+I, i, X, x, Y, y, Z, z, and any other characters are not used currently.
