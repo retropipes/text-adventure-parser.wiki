@@ -124,4 +124,20 @@
 
 \#t = Return from subroutine with failure
 
-I, i, X, x, Y, y, Z, z, and any other characters are not used currently.
+\#Z = Begin quest
+
+\#z = End quest
+
+\#Y = Set quest status
+
+\#y = Test quest status equal to
+
+\#X = Test quest status greater than
+
+\#x = Test quest status less than
+
+\#I = Increment quest status
+
+\#i = Decrement quest status
+
+Any other characters are not used currently.
