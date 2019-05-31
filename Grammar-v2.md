@@ -140,4 +140,16 @@
 
 \#i = Decrement quest status
 
+\#= = Define synonym
+
+\#+ = Show inventory
+
+\#- = Show equipment
+
+\#: = Show quest status
+
+\#; = Show quest details
+
+\#_ = Show statistics
+
 Any other characters are not used currently.
